@@ -274,3 +274,9 @@
   number: 10-2025-0169262
   date: 2025.11.11
   ack: NRF25, IITP25
+- title: Motion Prediction and Interaction Mediation System for Overcoming Latency in Multi-User Extended Reality (다중 사용자 확장현실 내 지연 극복을 위한 모션 예측 및 상호작용 중재 시스템)
+  authors: 최동수, 김민준, 김근희, 나현진, 전예지
+  status: applied
+  number: 10-2026-0214399
+  date: 2026.10.30
+  ack: IITP26, NRF26
