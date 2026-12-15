@@ -6,6 +6,9 @@ ko: 인터랙션 연구실
 university: Kumoh National Institute of Technology
 universityKo: 국립금오공과대학교
 
+# Google Search Console ownership (HTML tag method) for https://ilab-kit.github.io/ilab/
+googleSiteVerification: 8Dlwo4USG1hSv8YtBVTbNuXQJVA38GyAZfEbpQBNMGs
+
 # Home page headline; the word in <...> is shown in the accent colour
 headline: "<Touch>: sensed by robots, rendered for people."
 tagline: Sensing touch for robots and rendering it for people.
