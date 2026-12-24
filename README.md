@@ -14,7 +14,7 @@ Built with [Astro](https://astro.build). Pushing to `main` deploys automatically
 | `site.yaml` | 연구실 이름, 소개, 모집 문구, 연락처 |
 | `members.yaml` | 구성원 (사진은 `public/images/members/`에 넣고 `photo:`에 경로 입력) |
 | `news.yaml` | 연구실 소식 (맨 위에 추가하면 최신 소식) |
-| `publications.yaml` | 논문 (`type`, `title`, `authors`, `venue`, `year`) |
+| `publications.yaml` | 논문 (`type`, `title`, `authors`, `venue`, `year`). `doi`를 적으면 제목이 논문 원문으로 연결되고, 국제 논문은 BibTeX가 자동으로 만들어집니다 |
 | `patents.yaml` | 특허 |
 | `software.yaml` | SW(프로그램) 등록. 등록 문서의 생년월일 등 개인정보는 넣지 않습니다 |
 | `projects.yaml` | 연구과제 (`status: ongoing` / `completed`) |

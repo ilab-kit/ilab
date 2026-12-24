@@ -1,5 +1,7 @@
 # Publications. Newest first within each type.
 # type: journal | journal-other | journal-domestic | conference | conference-domestic
+# BibTeX is generated automatically for international papers. With a doi, the title links to the paper;
+# doi-meta.json holds the checked official data (authors, pages, ...) for a doi. Without it, the fields below are used.
 # Optional: doi, pdf, video, impact, notes (awards etc.), ack (ACK CODEs, e.g. "NRF25, IITP25" — matched to projects.yaml for acknowledgement tracking)
 
 - type: journal
@@ -16,18 +18,21 @@
   venue: 'Sensors and Actuators A: Physical, Vol. 398, 117357, Feb. 2026'
   year: 2026
   impact: IF 4.9
+  doi: 10.1016/j.sna.2025.117357
 - type: journal
   title: Design of interfacial cobalt oxide on titanium boride hybrid nanocomposites for enhanced electrochemical performance
   authors: Ramasubba Reddy Palem, Mruthyunjayachari Chattanahalli Devendrachari, Nadavala Siva Kumar, Mohammad Asif, Durga Prasad Pabba, Soo-Hong Lee*, Sang-Youn Kim*, Dong-Soo Choi*
   venue: Journal of Energy Storage, Vol. 133, 118026, Oct. 2025
   year: 2025
   impact: IF 9.8, Top 14%
+  doi: 10.1016/j.est.2025.118026
 - type: journal
   title: Redox-active phenol red-infused polypyrrole@MWCNT composites for high-performance symmetric supercapacitors
   authors: Mruthyunjayachari Chattanahalli Devendrachari, Ganesh Shimoga, Yong-Hae Heo, Seok-Han Lee, Ramasubba Reddy Palem, Harish Makri Nimbegondi Kotresh, Sang-Youn Kim*, Dong-Soo Choi*
   venue: Journal of Energy Storage, Vol. 131, 117518, Sep. 2025
   year: 2025
   impact: IF 9.8, Top 14%
+  doi: 10.1016/j.est.2025.117518
   ack: NRF25, IITP25
 - type: journal
   title: Enhanced oxygen evolution reaction by controlled assembly of Co3O4 nanorods on TiB2 nanosheets
@@ -35,44 +40,51 @@
   venue: Surfaces and Interfaces, Vol. 51, 104619, 2024
   year: 2024
   impact: IF 5.7, Top 17.4%
+  doi: 10.1016/j.surfin.2024.104619
   ack: NRF24
 - type: journal
   title: Cellulose graphitic carbon directed iron oxide interfaced polypyrrole electrode materials for high performance supercapacitors
-  authors: Ramasubba Reddy Palem, Mruthyunjayachari Chattanahalli Devendrachari, Ganesh Shimoga*, Chinna Bathula, Dae-Young Kim, Kyojung Hwang, Soo-Hong Lee, Dong-Soo Choi*, Sang-Youn Kim*
-  venue: International Journal of Biological Macromolecules, Vol. 253, No. 5, 127514, 2023
+  authors: Ramasubba Reddy Palem, Mruthyunjayachari Chattanahalli Devendrachari, Ganesh Shimoga*, Chinna Bathula, Soo-Hong Lee, Nadavala Siva Kumar, Ahmed S. Al-Fatesh, Dae-Young Kim, Kyojung Hwang, Dong-Soo Choi*, Sang-Youn Kim*
+  venue: International Journal of Biological Macromolecules, Vol. 253, No. 5, 127154, 2023
   year: 2023
   impact: IF 7.7, Top 6.4%
+  doi: 10.1016/j.ijbiomac.2023.127154
 - type: journal
   title: Advancing Energy Storage Competence through Copper Phthalocyanine Stabilized Titanium Nitride Hybrid Nanocomposites for Symmetric Supercapacitors
   authors: Mruthyunjayachari Chattanahalli Devendrachari, Ganesh Shimoga, Seok-Han Lee, Yong Hae Heo, Harish Makri Nimbegondi Kotresh, Ramasubba Reddy Palem, Sang-Youn Kim*, Dong-Soo Choi*
   venue: ACS Applied Energy Materials, Vol. 6, No. 21, 11199-11211, 2023
   year: 2023
   impact: IF 5.4, Top 26.9%
+  doi: 10.1021/acsaem.3c02093
   ack: NRF23
 - type: journal
   title: Head-Up Haptic Display using Dual-Mode Haptic Actuator for Vehicles
-  authors: Young Hae Heo, Tae-Hoon Kim, Dong-Soo Choi*, and Sang-Youn Kim
-  venue: IEEE Transactions on Industrial Electronics, Vol. 71, No. 3, 2799, 2023
+  authors: Yong Hae Heo, Tae-Hoon Kim, Dong-Soo Choi*, and Sang-Youn Kim
+  venue: IEEE Transactions on Industrial Electronics, Vol. 71, No. 3, 2779-2788, 2023
   year: 2023
   impact: IF 7.5, Top 2.6%
+  doi: 10.1109/tie.2023.3270545
 - type: journal
   title: Synergetic effects of Mo2C sphere/SCN nanocatalysts interface for nanomolar detection of uric acid and folic acid in presence of interferences
   authors: Pattan-Siddappa Ganesh, Mani Govindasamy, Sang-Youn Kim, Dong-Soo Choi, Hyun-U. Ko, Razan Abdullah Alshgari, and Chi-Hsien Huang
   venue: Ecotoxicology and Environmental Safety, Vol. 253, 114694, 2023
   year: 2023
   impact: IF 6.2, Top 8.5%
+  doi: 10.1016/j.ecoenv.2023.114694
 - type: journal
   title: Emotion-interactive empathetic transparent skin cushion with tailored frequency-dependent hydrogel–plasticized nonionic polyvinyl chloride interconnections
   authors: Dong-Soo Choi†, Jin Woo Bae†, Seok-Han Lee, Jin Ho Song, Da Wan Kim, Seungmoon Choi, Changhyun Pang*, and Sang-Youn Kim*
   venue: Chemical Engineering Journal, Vol. 442, 136142, 2022
   year: 2022
   impact: IF 13.3, Top 3.7%
+  doi: 10.1016/j.cej.2022.136142
 - type: journal
   title: 'Anthraquinone-2-sulfonic acid-Loaded Polyaniline Nanostructures: Construction of Symmetric Supercapacitor Electrodes Thereof'
   authors: Mruthyunjayachari Chattanahalli Devendrachari, Ganesh Shimoga, Seok-Han Lee, Yong Hae Heo, Harish Makri Nimbegondi Kotresh, Musthafa Ottakam Thotiyl, Sang-Youn Kim*, Dong-Soo Choi*
   venue: Journal of Energy Storage, Vol. 56, 106033, 2022
   year: 2022
   impact: IF 8.9, Top 17%
+  doi: 10.1016/j.est.2022.106033
   ack: NRF22
 - type: journal
   title: Soft Bidirectional Haptic I/O Module based on Bi-convex Patterned PVC Gel
@@ -80,101 +92,118 @@
   venue: Smart Materials and Structures, Vol. 30, No. 4, 2021
   year: 2021
   impact: IF 3.7, Top 22.4%
+  doi: 10.1088/1361-665x/abe3aa
 - type: journal
   title: Electrically Adaptive and Shape-changeable Invertible Microlens
   authors: Jin Woo Bae†, Dong-Soo Choi†, In-Ho Yun, Dong-Heon Han, Seung-Ju Oh, Tae-Hoon Kim, Jeong Ho Cho, Liwei Lin*, and Sang-Youn Kim*
   venue: ACS Applied Materials and Interfaces, Vol. 13, No. 8, 2021
   year: 2021
   impact: IF 8.3, Top 15.7%
+  doi: 10.1021/acsami.0c21497
 - type: journal
   title: 'Bio-Inspired Soft Robotics: Tunable Photo-Actuation Behavior of Azo Chromophore Containing Liquid Crystalline Elastomers'
-  authors: Ganesh Shimoga, Dong-Soo Choi, and Sang-Youn Kim*
+  authors: Ganesh Shimoga*, Dong-Soo Choi, and Sang-Youn Kim*
   venue: Applied Sciences-Basel, Vol. 11, No. 3, 2021
   year: 2021
   impact: IF 2.5, Top 24.6%
+  doi: 10.3390/app11031233
 - type: journal
   title: Polypyrrole-Based Metal Nanocomposite Electrode Materials for High-Performance Supercapacitors
-  authors: Ganesh Shimoga†, Ramasubba Reddy Palem†, Dong-Soo Choi, Eun-Jae Shin, Pattan-Siddappa Ganesh, Ganesh Dattatraya Saratale, Rijuta Ganesh Saratale, Soo-Hong Lee, and Sang-Youn Kim*
+  authors: Ganesh Shimoga†*, Ramasubba Reddy Palem†, Dong-Soo Choi, Eun-Jae Shin, Pattan-Siddappa Ganesh, Ganesh Dattatraya Saratale, Rijuta Ganesh Saratale, Soo-Hong Lee, and Sang-Youn Kim*
   venue: Metals, Vol. 11, No. 6, 2021
   year: 2021
   impact: IF 2.6, Top 27.8%
+  doi: 10.3390/met11060905
 - type: journal
   title: Testing and evaluation of electro- vari-focal/chromic lens
   authors: Tae-Hoon Kim, Hyun-Jeong Kim, Dong-Soo Choi, Yoon-Chae Nah*, and Sang-Youn Kim*
   venue: Smart Materials and Structures, Vol. 30, 2021
   year: 2021
   impact: IF 3.7, Top 22.4%
+  doi: 10.1088/1361-665x/ac15a2
 - type: journal
   title: Electrochemical investigations and theoretical studies of biocompatible niacin-modified carbon paste electrode interface for electrochemical sensing of folic acid
   authors: Pattan-Siddappa Ganesh, Sang-Youn Kim*, Dong-Soo Choi, Savas Kaya*, Goncagül Serdaroğlu, Ganesh Shimoga, Eun-Jae Shin, and Seok-Han Lee
   venue: Journal of Analytical Science and Technology, Vol. 12, 2021
   year: 2021
   impact: IF 2.5, Top 54.7%
+  doi: 10.1186/s40543-021-00301-6
 - type: journal
   title: Flexible Vibrotactile Actuator based on Dielectric Elastomer for Smart Handheld Devices
-  authors: Yong Hae Heo, Dong-Soo Choi†, Do Eun Kim, and Sang-Youn Kim
+  authors: Yong Hae Heo†, Dong-Soo Choi†, Do Eun Kim, and Sang-Youn Kim*
   venue: Applied Sciences-Basel, Vol. 11, No. 24, 12020, 2021
   year: 2021
   impact: IF 2.5, Top 24.6%
+  doi: 10.3390/app112412020
 - type: journal
   title: 'Beyond Human Hand: Shape-Adaptive and Reversible Magnetorheological Elastomer-Based Robot Gripper Skin'
   authors: Dong-Soo Choi, Tae-Hoon Kim, Seok-Han Lee, Changhyun Pang, Jin Woo Bae,* and Sang-Youn Kim*
   venue: ACS Applied Materials and Interfaces, Vol. 12, No. 39, 2020
   year: 2020
   impact: IF 8.3, Top 15.7%
+  doi: 10.1021/acsami.0c11783
 - type: journal
   title: Transparent and Soft Haptic Actuator for Interaction with Flexible/deformable Devices
   authors: Dong-Soo Choi, Seok-Han Lee, and Sang-Youn Kim*
   venue: IEEE Access, Vol. 8, 2020
   year: 2020
   impact: IF 3.4, Top 34.6%
+  doi: 10.1109/access.2020.3023996
 - type: journal
   title: A Tiny Haptic Knob Based on Magnetorheological Fluids
   authors: Yong Hae Heo†, Dong-Soo Choi†, In-Ho Yun and Sang-Youn Kim*
   venue: Applied Sciences-Basel, Vol. 10, No. 15, 2020
   year: 2020
   impact: IF 2.5, Top 24.6%
+  doi: 10.3390/app10155118
 - type: journal
   title: Development of Haptic Stylus for Manipulating Virtual Objects in Mobile Devices
   authors: Dong-Soo Choi†, In-Ho Yun†, Tae-Hoon Kim, SangKyu Byeon, and Sang-Youn Kim*
   venue: Actuators, Vol. 9, No. 2, 2020
   year: 2020
   impact: IF 2.2, Top 41.2%
+  doi: 10.3390/act9020030
 - type: journal
   title: Transparent Film-Type Vibrotactile Actuator Array and Its Haptic Rendering Using Beat Phenomenon
   authors: Dong-Soo Choi, Sang-Youn Kim*
   venue: Sensors, Vol. 19, No. 16, 3490, 2019
   year: 2019
   impact: IF 3.4, Top 31.6%
+  doi: 10.3390/s19163490
 - type: journal
-  title: Design of Wavy Ag Microwire Array for Mechanically Stable Multimodal Vibrational Haptic Interface
+  title: Design of Wavy Ag Microwire Array for Mechanically Stable, Multimodal Vibrational Haptic Interface
   authors: Joohoon Kang†, Jae Hoon Park†, Dong-Soo Choi, Do Hwan Kim, Sang-Youn Kim*, and Jeong Ho Cho*
   venue: Advanced Functional Materials, Vol. 29, No. 35, 1902703, 2019
   year: 2019
   impact: IF 18.5, Top 4.34%
+  doi: 10.1002/adfm.201902703
 - type: journal
   title: Design of a Multi-Functional Module for Visually Impaired Persons
   authors: Dong-Soo Choi†, Tae-Heon Yang†, Won-Chul Bang, and Sang-Youn Kim*
   venue: International Journal of Precision Engineering and Manufacturing, Vol. 19, No. 11, 2018
   year: 2018
   impact: IF 2.6, Top 35%
+  doi: 10.1007/s12541-018-0202-0
 - type: journal
   title: Focus-tunable Double Convex Lens based on Non-ionic Electroactive Gel
   authors: Dong-Soo Choi, Jaeu Jeong, Eun-Jae Shin and Sang-Youn Kim*
   venue: Optics Express, Vol. 25, No. 17, 2017
   year: 2017
   impact: IF 3.2, Top 30.2%
+  doi: 10.1364/oe.25.020133
 - type: journal
   title: High-Performance PVC Gel for Adaptive Micro-Lenses with Variable Focal Length
   authors: Jin Woo Bae, Eun-Jae Shin, Jaeu Jeong, Dong-Soo Choi, Jong Eun Lee, Byeong Uk Nam, Liwei Lin*, and Sang-Youn Kim*
   venue: Scientific Reports, DOI:10.1038/s41598-017-02324-9, 2017
   year: 2017
   impact: IF 3.8, Top 18.6%
+  doi: 10.1038/s41598-017-02324-9
 - type: journal-other
   title: Frequency based Tactile Rendering Method for Pin-array Tactile Devices
   authors: Sang-Youn Kim, Yu-Joon Kim, Dong-Soo Choi, and Byeong-Seok Shin*
   venue: Journal of Ambient Intelligence and Humanized Computing, 2019
   year: 2019
+  doi: 10.1007/s12652-019-01408-w
 - type: journal-other
   title: Thin and Tiny Focus-tunable Lens for Mobile Devices and Its Measurement System
   authors: Dong-Soo Choi, Jaeu Jeong, Eun-Jae Shin, and Sang-Youn Kim*
@@ -251,28 +280,33 @@
   authors: Ye-Ji Jun, and Dong-Soo Choi
   venue: 2024 IEEE 18th International Conference on Application of Information and Communication Technologies (AICT)
   year: 2024
+  doi: 10.1109/aict61888.2024.10740408
   ack: Meta24, NRF24
 - type: conference
   title: A Conceptual Design of a Deep Learning Framework for Emotion-Driven Optimization of Virtual Reality Content
   authors: Hongrok Lee, Min-Jun Kim, and Dong-Soo Choi
   venue: International Conference on Innovation, Communication and Engineering 2023 (ICICE 2023)
   year: 2023
+  doi: 10.1049/icp.2024.0237
   ack: Meta23, NRF23
 - type: conference
   title: Design of Augmented Reality Educational Content Based on a Multi-Modal Approach for Holistic Development in Early Childhood
   authors: Gyeongmi Kim, Hyeonseo Kim, Ye-Ji Jun, and Dong-Soo Choi
   venue: International Conference on Innovation, Communication and Engineering 2023 (ICICE 2023)
   year: 2023
+  doi: 10.1049/icp.2024.0244
   ack: Meta23, ICT23
 - type: conference
   title: Self-deformable Micro-lens based on Plasticized Polyvinyl Chloride
   authors: Seok-Han Lee, Hyun-Jeong Kim, Dong-Soo Choi, Jin Woo Bae and Sang-Youn Kim
   venue: 18th IEEE International Conference on Nano/Micro Engineered and Molecular Systems
+  year: 2023
 - type: conference
   title: Wireless Dual Mode Haptic Thimble based on Magnetoactive Rubber
   authors: Yong Hae Heo, Mohammad Shadman Hashem, Gyubin An, Hyun-Jeong Kim, Dong-Soo Choi, Seokhee Jeon, and Sang-Youn Kim
   venue: 2023 World Haptics Conference (WHC 2023)
   year: 2023
+  doi: 10.1109/whc56415.2023.10224377
 - type: conference
   title: Tiny and Simple View Lighting Module Using a Self-deformable Adaptive Microlens
   authors: Seok-Han Lee, Dong-Soo Choi, Yong Hae Heo, Hyun-U Ko, and Sang-Youn Kim
@@ -287,14 +321,16 @@
     - Oral presentation
 - type: conference
   title: Transparent and Soft Vibrotactile Actuator based on Silicone Rubber
-  authors: Seok-Han Lee, Dong-Soo Choi, YeongSeok Do, and Sang-Youn Kim
+  authors: Seok-Han Lee, Dong-Soo Choi, Hye-Sun Lee, Ganesh Shimoga, and Sang-Youn Kim
   venue: 19th International Conference on Control, Automation and Systems (ICCAS 2019)
   year: 2019
+  doi: 10.23919/iccas47443.2019.8971561
 - type: conference
   title: Wavy Silicone Rubber based Flexible Vibrotactile Actuator
-  authors: YeongSeok Do, Dong-Soo Choi, Seok-Han Lee, and Sang-Youn Kim
+  authors: YeongSeok Do, Dong-Soo Choi, Ganesh Shimoga, and Sang-Youn Kim
   venue: 19th International Conference on Control, Automation and Systems (ICCAS 2019)
   year: 2019
+  doi: 10.23919/iccas47443.2019.8971491
 - type: conference
   title: Haptic Rendering of Object's Roughness using Inverse Perlin Noise
   authors: Sang-Youn Kim, Seong-Man Cho, Dong-Soo Choi, and Byeong-Seok Shin
@@ -307,6 +343,7 @@
   authors: Dong-Soo Choi, Ganesh Shimoga, Eun-Jae Shin, and Sang-Youn Kim
   venue: SPIE Nano-, Bio-, Info-Tech Sensors and 3D Systems 2019
   year: 2019
+  doi: 10.1117/12.2518831
   notes:
     - Oral presentation
 - type: conference
@@ -321,6 +358,7 @@
   authors: Dong-Soo Choi, SiHo Ryu, YeongSeok Do, Ki-Uk Kyung, Kyeongbok Jin, and Sang-Youn Kim
   venue: IEEE International Conference on Consumer Electronics (ICCE) 2019
   year: 2019
+  doi: 10.1109/icce.2019.8662116
   notes:
     - Oral presentation
 - type: conference
@@ -328,6 +366,7 @@
   authors: Dong-Soo Choi and Sang-Youn Kim
   venue: Asia Haptics 2018
   year: 2018
+  doi: 10.1007/978-981-13-3194-7_53
   notes:
     - Demo presentation
 - type: conference
@@ -335,6 +374,7 @@
   authors: SiHo Ryu, Dong-Soo Choi, and Sang-Youn Kim
   venue: Asia Haptics 2018
   year: 2018
+  doi: 10.1007/978-981-13-3194-7_52
   notes:
     - Best Demo Award nominee
 - type: conference
@@ -366,11 +406,13 @@
   authors: SangKyu Byeon, Dong-Soo Choi, Won-Hyeong Park, Yu-Joon Kim, Ki-Uk Kyung, and Sang-Youn Kim
   venue: Asia Haptics, 2014
   year: 2014
+  doi: 10.1007/978-4-431-55690-9_34
 - type: conference
   title: A Motion and Haptic System for Immersive Games
   authors: Sang-Youn Kim, Dong-Soo Choi, Kyeong-Jin Jeon
   venue: 'LNEE, Vol. 214, pp. 905-914, 2013 (Ubiquitous Information Technologies and Applications: CUTE 2012)'
   year: 2012
+  doi: 10.1007/978-94-007-5857-5_98
   notes:
     - Oral presentation
 - type: conference
@@ -385,6 +427,7 @@
   authors: Sang-Youn Kim, Dong-Soo Choi, Won-Hyung Park
   venue: 'Communications in Computer and Information Science, Vol. 351, pp. 1-7, 2012 (Computer Applications for Graphics, Grid Computing, and Industrial Environment : CGAG 2012)'
   year: 2012
+  doi: 10.1007/978-3-642-35600-1_1
   notes:
     - Oral presentation
 - type: conference-domestic
