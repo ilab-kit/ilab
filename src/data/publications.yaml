@@ -502,14 +502,14 @@
   year: 2024
   ack: NRF24, Meta24
 - type: conference-domestic
-  title: 자기유변 탄성체 기반 햅틱 액추에이터를 이용한 차량용 헤드-업 햅틱 티스플레이
+  title: 자기유변 탄성체 기반 햅틱 액추에이터를 이용한 차량용 헤드-업 햅틱 디스플레이
   authors: 허용해, 최동수, 김상연
   venue: 2023 제 1회 한국햅틱스학술대회
   year: 2023
   notes:
     - 우수시연상
 - type: conference-domestic
-  title: 듀얼 모드 햅틱 에이터를 이용한 차량용 헤드-업 햅틱 티스플레이
+  title: 듀얼 모드 햅틱 액추에이터를 이용한 차량용 헤드-업 햅틱 디스플레이
   authors: 허용해, 최동수, 김상연
   venue: 2023 제 1회 한국햅틱스학술대회
   year: 2023

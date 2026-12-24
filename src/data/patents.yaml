@@ -14,12 +14,12 @@
   status: international
   number: US 11,439,899 B2
 - title: Touch Pen for Providing Traveling Vibrotactile Feedback (스마트기기와의 사이에 이동 진동 감각을 제공하는 터치펜)
-  authors: Sang-Youn Kim, Won-Hyeong Park, and Dong-Soo Choi
+  authors: Sang-Youn Kim, Dong-Soo Choi, and Won-Hyeong Park
   status: registered
   number: 10-1508134
   date: 2015.03.27
 - title: Haptic Module for Mobile Device Having Function of Vibrotactile Traveling Wave Generation (이동 진동파 생성이 가능한 모바일 디바이스용 햅틱 모듈)
-  authors: Sang-Youn Kim, Gil-Ho Song, Dong-Soo Choi, Yu-Joon Kim, Won-Hyeong Park, Jin-Sang Hwang, and Hwan Seok Kim
+  authors: Sang-Youn Kim, Gil-Ho Song, Dong-Soo Choi, Yu-Joon Kim, In-Ho Yun, Won-Hyeong Park, Jin-Sang Hwang, and Hwan Seok Kim
   status: registered
   number: 10-1556390
   date: 2015.09.22
@@ -29,20 +29,20 @@
   number: 10-1922098
   date: 2018.11.20
 - title: Linear Actuator based on Magneto-rheological Fluid (자기유변유체 기반 리니어 액추에이터)
-  authors: Sang-Youn Kim, Sang-Kyu Byeon, Jaeu Jeong, and Dong-Soo Choi
+  authors: Sang-Youn Kim, Sang-Kyu Byeon, and Dong-Soo Choi
   status: registered
   number: 10-1922097
   date: 2018.11.20
 - title: Pressure and Tension Sensor (압력인장 센서)
-  authors: Dong-Soo Choi, Jaeu Jeong, Jin Woo Bae, SiHo Ryu, and Sang-Youn Kim
+  authors: Dong-Soo Choi, Jaeu Jeong, Sang-Youn Kim, Jin Woo Bae, and SiHo Ryu
   status: registered
   number: 10-1986194
-  date: 2019.05.31
+  date: 2019.05.30
 - title: Adjustable Lens Device with Lens Operating Actuator (렌즈 작동 액추에이터를 갖는 가변 렌즈 장치)
   authors: Dong-Soo Choi, SiHo Ryu, Eun-Jae Shin, and Sang-Youn Kim
   status: registered
   number: 10-1986756
-  date: 2018.08.31
+  date: 2019.05.31
 - title: Variable Lens Module using Magneto-rheological Elastomer and Imaging Apparatus Comprising the Same (자기유변탄성체를 이용한 가변렌즈모듈과 이를 포함하는 촬상장치)
   authors: Dong-Soo Choi, SiHo Ryu, Sang-Youn Kim, and Han-Eol Bae
   status: registered
@@ -69,7 +69,7 @@
   number: 10-2111255
   date: 2020.05.11
 - title: Articulated Robot using Rheological Elastomer (유변탄성체를 이용한 다관절 로봇)
-  authors: Dong-Soo Choi, SiHo Ryu, Eun-Jae Shin, and Sang-Youn Kim
+  authors: Dong-Soo Choi, SiHo Ryu, Sang-Youn Kim, and Eun-Jae Shin
   status: registered
   number: 10-2128073
   date: 2020.06.23
@@ -93,16 +93,16 @@
   status: registered
   number: 10-2135533
   date: 2020.07.13
-- title: Intaglio Shape Deformation Control Panel using Smart Material (스마트물질 기반 음각 형성 변형 컨트롤 패널)
+- title: Intaglio Shape Deformation Control Panel using Smart Material (스마트물질 기반 음각 형상 변형 컨트롤 패널)
   authors: Dong-Soo Choi, Seok-Han Lee, and Sang-Youn Kim
-  status: applied
-  number: 10-2019-0177199
-  date: 2019.12.28
-- title: Relief Shape Deformation Control Panel using Smart Material (스마트물질 기반 양각 형성 변형 컨트롤 패널)
+  status: registered
+  number: 10-2153838
+  date: 2020.09.02
+- title: Relief Shape Deformation Control Panel using Smart Material (스마트물질 기반 양각 형상 변형 컨트롤 패널)
   authors: Dong-Soo Choi, Seok-Han Lee, and Sang-Youn Kim
-  status: applied
-  number: 10-2019-0177198
-  date: 2019.12.28
+  status: registered
+  number: 10-2153837
+  date: 2020.09.02
 - title: Vibration Actuator using MRE and Electro-permanent Magnet (MRE와 전자석을 이용한 진동 액추에이터)
   authors: Jin-Sang Hwang, Dong-Soo Choi, SiHo Ryu, Seok-Han Lee, YeongSeok Do, Hyeong-Hoi Choi, and Sang-Youn Kim
   status: registered
@@ -127,7 +127,7 @@
   authors: Seok-Han Lee, Dong-Soo Choi, and Sang-Youn Kim
   status: registered
   number: 10-2251205
-  date: 2021.05.16
+  date: 2021.05.06
 - title: Fine Texture Providing Device (미세 재질감 제공 장치)
   authors: Dong-Soo Choi, YeongSeok Do, Yong Hae Heo, Seok-Han Lee, and Sang-Youn Kim
   status: registered
@@ -152,7 +152,7 @@
   authors: 오세휘, 황종윤, 진경복, 최동수, 이석한, 김성호, 김상연
   status: registered
   number: 10-2316229
-  date: 2021.08.20
+  date: 2021.10.18
 - title: Apparatus for Generating Touch Sensation based on Virtual Environment (가상 환경 기반의 촉각 생성 장치)
   authors: Dong-Soo Choi, Hye-Sun Lee, Sang-Youn Kim, Tae-Hoon Kim, Ji Soo Ha, Eun Hyuk Yim
   status: registered
@@ -224,7 +224,7 @@
   number: 10-2405010
   date: 2022.05.30
 - title: 열가소성 고분자 기반 안경의 제조방법
-  authors: 고현우, 김태훈, 정성원, 최동수, 김상연
+  authors: 고현우, 정성원, 김태훈, 최동수, 김상연
   status: registered
   number: 10-2452824
   date: 2022.10.05
