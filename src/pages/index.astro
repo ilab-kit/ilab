@@ -13,9 +13,11 @@ const news = load("news").slice(0, 5);
 // site.headline marks the accented word with <...>; split into [plain, accent, plain, ...]
 const headline = (site.headline || "We design how people <touch>, feel and interact with the digital world.").split(/<([^>]+)>/);
 
+// PCT entries are international applications, not registrations
+const registered = patents.filter((p) => p.status !== "applied" && !p.number.startsWith("PCT"));
 const stats = [
   { n: pubs.filter((p) => p.type === "journal").length, label: "SCIE journal papers" },
-  { n: patents.filter((p) => p.status !== "applied").length, label: "Registered patents" },
+  { n: registered.length, label: "Registered patents" },
   { n: projects.length, label: "Research projects" },
   { n: members.filter((m) => m.group !== "alumni").length, label: "Current members" },
 ];
