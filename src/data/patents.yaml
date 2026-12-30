@@ -1,4 +1,5 @@
 # Patents. status: international | registered | applied
+# Lapsed patents stay listed as registered; the note at the top of the Patents page covers them.
 # Optional ack: ACK CODEs (e.g. "NRF25, IITP25") matched to projects.yaml
 
 - title: 폴리머 기반 가변 렌즈 및 이를 위한 전기활성 폴리머와 그 제조 방법
@@ -13,6 +14,16 @@
   authors: Dong-Soo Choi et al.
   status: international
   number: US 11,439,899 B2
+- title: A Possible Feedback Game Controller on Wrist (손목 근감각 제공이 가능한 게임 컨트롤러)
+  authors: 김상연, 박원형, 최동수, 임은정
+  status: registered
+  number: 10-1447625
+  date: 2014.09.29
+- title: A Possible Feedback Game Controller on Arms (팔 전체에 피드백이 가능한 게임 컨트롤러)
+  authors: 김상연, 박원형, 최동수, 임은정
+  status: registered
+  number: 10-1463788
+  date: 2014.11.14
 - title: Touch Pen for Providing Traveling Vibrotactile Feedback (스마트기기와의 사이에 이동 진동 감각을 제공하는 터치펜)
   authors: Sang-Youn Kim, Dong-Soo Choi, and Won-Hyeong Park
   status: registered
@@ -23,6 +34,21 @@
   status: registered
   number: 10-1556390
   date: 2015.09.22
+- title: Haptic Display (햅틱 디스플레이)
+  authors: Sang-Youn Kim, Jin Woo Bae, Won-Hyeong Park, Eun-Jae Shin, Dong-Soo Choi, and Jaeu Jeong
+  status: registered
+  number: 10-1837505
+  date: 2018.03.06
+- title: Micro Lens (마이크로 렌즈)
+  authors: 김상연, 김현성, 김정원, 이종은, 박현준, 최동수, 변상규
+  status: registered
+  number: 10-1880110
+  date: 2018.07.13
+- title: Haptic Glove (햅틱 글로브)
+  authors: 김상연, 변상규, 정재우, 최동수, 최승복
+  status: registered
+  number: 10-1902224
+  date: 2018.09.19
 - title: Variable Focus Double Convex Lens (가변 초점 양볼록 렌즈)
   authors: Dong-Soo Choi, Sang-Youn Kim, Jaeu Jeong, Eun-Jae Shin, and Jin Woo Bae
   status: registered
@@ -48,6 +74,11 @@
   status: registered
   number: 10-2006611
   date: 2019.07.29
+- title: Stacking Type Magneto-rheological Elastomer (적층형 자기유변탄성체)
+  authors: Dong-Soo Choi, Jaeu Jeong, Sang-Youn Kim, Jin Woo Bae, SiHo Ryu, and Kyoung-Bok Jin
+  status: registered
+  number: 10-2019215
+  date: 2019.09.02
 - title: Deformation Haptic Device (형상 변형 햅틱장치)
   authors: Dong-Soo Choi, SiHo Ryu, Seok-Han Lee, YeongSeok Do, and Sang-Youn Kim
   status: registered
@@ -63,6 +94,41 @@
   status: registered
   number: 10-2088631
   date: 2020.03.09
+- title: Magnetic Variable Aperture (자기 가변 조리개)
+  authors: Dong-Soo Choi, SiHo Ryu, Eun-Jae Shin, and Sang-Youn Kim
+  status: registered
+  number: 10-2090691
+  date: 2020.03.12
+- title: Deformation Haptic Device (형상 변형 햅틱장치)
+  authors: Dong-Soo Choi, SiHo Ryu, Seok-Han Lee, YeongSeok Do, and Sang-Youn Kim
+  status: registered
+  number: 10-2102960
+  date: 2020.04.14
+- title: Deformation Haptic Device (형상 변형 햅틱장치)
+  authors: Dong-Soo Choi, SiHo Ryu, Seok-Han Lee, YeongSeok Do, and Sang-Youn Kim
+  status: registered
+  number: 10-2102961
+  date: 2020.04.14
+- title: Haptic Actuator (햅틱 액추에이터)
+  authors: Dong-Soo Choi, SiHo Ryu, YeongSeok Do, Seok-Han Lee, and Sang-Youn Kim
+  status: registered
+  number: 10-2102962
+  date: 2020.04.14
+- title: Haptic Actuator (햅틱 액추에이터)
+  authors: Dong-Soo Choi, SiHo Ryu, YeongSeok Do, Seok-Han Lee, and Sang-Youn Kim
+  status: registered
+  number: 10-2102963
+  date: 2020.04.14
+- title: Haptic Actuator (햅틱 액추에이터)
+  authors: Dong-Soo Choi, SiHo Ryu, YeongSeok Do, Seok-Han Lee, and Sang-Youn Kim
+  status: registered
+  number: 10-2102964
+  date: 2020.04.14
+- title: Haptic Actuator (햅틱 액추에이터)
+  authors: Dong-Soo Choi, SiHo Ryu, YeongSeok Do, Seok-Han Lee, and Sang-Youn Kim
+  status: registered
+  number: 10-2102965
+  date: 2020.04.14
 - title: Pin Type Haptic Actuator (핀 타입 햅틱 액츄에이터)
   authors: SiHo Ryu, Dong-Soo Choi, Sang-Youn Kim, 백승현
   status: registered
@@ -103,6 +169,31 @@
   status: registered
   number: 10-2153837
   date: 2020.09.02
+- title: Shock Vibration Actuator (충격식 진동 액추에이터)
+  authors: Dong-Soo Choi, Seok-Han Lee, YeongSeok Do, and Sang-Youn Kim
+  status: registered
+  number: 10-2162340
+  date: 2020.09.25
+- title: Shoes (신발)
+  authors: Dong-Soo Choi, YeongSeok Do, Seok-Han Lee, and Sang-Youn Kim
+  status: registered
+  number: 10-2162341
+  date: 2020.09.25
+- title: Vibration Flow Providing Device (진동 흐름 제공장치)
+  authors: Dong-Soo Choi, YeongSeok Do, Seok-Han Lee, Yong Hae Heo, and Sang-Youn Kim
+  status: registered
+  number: 10-2200312
+  date: 2021.01.04
+- title: Augmented Reality-Based Interface (증강현실 기반 인터페이스)
+  authors: 최동수, 김용규, 김덕수, 이석한, 김대건, 김상연
+  status: registered
+  number: 10-2222903
+  date: 2021.02.25
+- title: Haptic Actuator based on Dielectric Elastomer (유전 탄성체 기반 햅틱 액추에이터)
+  authors: Dong-Soo Choi, Seok-Han Lee, and Sang-Youn Kim
+  status: registered
+  number: 10-2232892
+  date: 2021.03.22
 - title: Vibration Actuator using MRE and Electro-permanent Magnet (MRE와 전자석을 이용한 진동 액추에이터)
   authors: Jin-Sang Hwang, Dong-Soo Choi, SiHo Ryu, Seok-Han Lee, YeongSeok Do, Hyeong-Hoi Choi, and Sang-Youn Kim
   status: registered
@@ -123,6 +214,16 @@
   status: registered
   number: 10-2234432
   date: 2021.03.25
+- title: Shape Deformation Control Panel using Electroactive Polymer (전기활성고분자 기반 형상 변형 컨트롤 패널)
+  authors: Dong-Soo Choi, Seok-Han Lee, and Sang-Youn Kim
+  status: registered
+  number: 10-2235905
+  date: 2021.03.30
+- title: Controller Capable of Change Length (길이 변화가 가능한 컨트롤러)
+  authors: Dong-Soo Choi and Sang-Youn Kim
+  status: registered
+  number: 10-2248934
+  date: 2021.04.29
 - title: Haptic Actuator based on Dielectric Elastomer (유전 탄성체 기반 햅틱 액추에이터)
   authors: Seok-Han Lee, Dong-Soo Choi, and Sang-Youn Kim
   status: registered

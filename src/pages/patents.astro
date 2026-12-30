@@ -34,6 +34,7 @@ const sorted = [...items].sort((a, b) => (b.date || "9999").localeCompare(a.date
         {count("international")} international and {count("registered")} registered Korean patents, {count("applied")} pending,
         and {count("software")} registered software.
       </p>
+      <p class="note">Listed by registration; includes patents no longer in force.</p>
     </header>
 
     <div class="tabs" role="group" aria-label="Filter patents">
@@ -119,6 +120,10 @@ const sorted = [...items].sort((a, b) => (b.date || "9999").localeCompare(a.date
 </script>
 
 <style>
+  .page-head .note {
+    margin-top: 8px;
+    font-size: 14px;
+  }
   .ack-active {
     display: inline-flex;
     align-items: center;
