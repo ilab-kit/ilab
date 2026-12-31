@@ -9,8 +9,12 @@ universityKo: 국립금오공과대학교
 # Google Search Console ownership (HTML tag method) for https://ilab-kit.github.io/ilab/
 googleSiteVerification: 8Dlwo4USG1hSv8YtBVTbNuXQJVA38GyAZfEbpQBNMGs
 
-# Home page headline; the word in <...> is shown in the accent colour
-headline: "<Touch>: sensed by robots, rendered for people."
+# Home page headline, one line each. Pointing at the "robots" line turns the hand on the surface into a robot gripper,
+# the "people" line turns it back into a hand.
+headline:
+  intro: "Touch:"
+  robots: "sensed by robots,"
+  people: "rendered for people."
 tagline: Sensing touch for robots and rendering it for people.
 
 heroKo: 피지컬 AI부터 XR까지, 로봇과 사람을 위한 촉각 기술을 연구합니다.

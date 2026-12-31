@@ -1,6 +1,6 @@
 ---
 import Base from "../layouts/Base.astro";
-import TactileField from "../components/TactileField.astro";
+import PinSurface from "../components/PinSurface.astro";
 import { load, url, img } from "../lib/data.js";
 
 const site = load("site");
@@ -10,8 +10,6 @@ const patents = load("patents");
 const projects = load("projects");
 const members = load("members");
 const news = load("news").slice(0, 5);
-// site.headline marks the accented word with <...>; split into [plain, accent, plain, ...]
-const headline = (site.headline || "We design how people <touch>, feel and interact with the digital world.").split(/<([^>]+)>/);
 
 // PCT entries are international applications, not registrations
 const registered = patents.filter((p) => p.status !== "applied" && !p.number.startsWith("PCT"));
@@ -24,32 +22,14 @@ const stats = [
 ---
 
 <Base>
-  <section class="hero">
-    <TactileField />
-    <div class="container hero-inner">
-      <div class="eyebrow">{site.fullName} · {site.university}</div>
-      <h1>
-        {headline.map((part, i) => (i % 2 ? <em>{part}</em> : part))}
-      </h1>
-      <p class="hero-ko">{site.ko} — {site.heroKo || `${site.intro.ko.split(".")[0]}.`}</p>
-      <div class="hero-cta">
-        <a class="btn" href={url("/research")}>Explore research</a>
-        <a class="btn ghost" href="#join">Join the lab</a>
-      </div>
-      <div class="hint" aria-hidden="true">
-        <span class="hint-dot"></span>
-        <span class="hint-mouse">Move your cursor or click — the surface responds.</span>
-        <span class="hint-touch">Touch or swipe — the surface responds.</span>
-      </div>
-    </div>
-  </section>
+  <PinSurface headline={site.headline} text={site.heroKo} who={[`${site.universityKo} ${site.ko}`, site.university]}>
+    <a class="btn" href={url("/research")}>Explore research</a>
+    <a class="btn ghost" href="#join">Join the lab</a>
+  </PinSurface>
 
-  <section class="container stats">
+  <section class="container stats" aria-label="The lab in numbers">
     {stats.map((s) => (
-      <div class="stat reveal">
-        <div class="stat-n" data-count={s.n}>{s.n}</div>
-        <div class="stat-l">{s.label}</div>
-      </div>
+      <div class="stat"><b>{s.n}</b><span>{s.label}</span></div>
     ))}
   </section>
 
@@ -122,48 +102,7 @@ const stats = [
   </section>
 </Base>
 
-<script>
-  // Count-up animation for the stats strip
-  const io = new IntersectionObserver((entries) => {
-    for (const e of entries) {
-      if (!e.isIntersecting) continue;
-      io.unobserve(e.target);
-      const el = e.target as HTMLElement;
-      const target = Number(el.dataset.count);
-      if (matchMedia("(prefers-reduced-motion: reduce)").matches) continue;
-      const t0 = performance.now();
-      const tick = (t: number) => {
-        const p = Math.min((t - t0) / 1200, 1);
-        el.textContent = String(Math.round(target * (1 - Math.pow(1 - p, 3))));
-        if (p < 1) requestAnimationFrame(tick);
-      };
-      requestAnimationFrame(tick);
-    }
-  });
-  document.querySelectorAll("[data-count]").forEach((el) => io.observe(el));
-</script>
-
 <style>
-  .hero {
-    position: relative;
-    min-height: min(88vh, 820px);
-    display: flex;
-    align-items: center;
-    overflow: hidden;
-    margin-top: -64px;
-    padding-top: 64px;
-    cursor: crosshair;
-  }
-  .hero-inner {
-    position: relative;
-    z-index: 1;
-    pointer-events: none;
-    padding-top: 40px;
-    padding-bottom: 60px;
-  }
-  .hero-inner a {
-    pointer-events: auto;
-  }
   .eyebrow {
     font-family: var(--mono);
     font-size: 13px;
@@ -172,93 +111,31 @@ const stats = [
     letter-spacing: 0.08em;
     margin-bottom: 20px;
   }
-  .hero h1 {
-    font-size: clamp(40px, 7.4vw, 92px);
-    font-weight: 600;
-    letter-spacing: -0.045em;
-    line-height: 1.02;
-    max-width: 13ch;
-    text-wrap: balance;
-    margin-bottom: 24px;
-    text-shadow: 0 0 24px var(--bg), 0 0 8px var(--bg);
-  }
-  .hero h1 em {
-    font-style: normal;
-    color: var(--accent);
-  }
-  .hero-ko {
-    font-size: 18px;
-    color: var(--muted);
-    max-width: 560px;
-    margin-bottom: 32px;
-    text-shadow: 0 0 12px var(--bg);
-  }
-  .hero-cta {
-    display: flex;
-    gap: 12px;
-    flex-wrap: wrap;
-  }
-  .hero-cta .ghost {
-    background: color-mix(in oklab, var(--bg) 70%, transparent);
-  }
-  .hint {
-    margin-top: 48px;
-    font-family: var(--mono);
-    font-size: 12px;
-    color: var(--muted);
-    display: flex;
-    align-items: center;
-    gap: 10px;
-  }
-  .hint-touch {
-    display: none;
-  }
-  @media (hover: none) {
-    .hint-mouse { display: none; }
-    .hint-touch { display: inline; }
-  }
-  .hint-dot {
-    width: 8px;
-    height: 8px;
-    border-radius: 50%;
-    background: var(--accent);
-    animation: ping 1.8s infinite;
-  }
-  @keyframes ping {
-    0% { box-shadow: 0 0 0 0 color-mix(in oklab, var(--accent) 60%, transparent); }
-    100% { box-shadow: 0 0 0 12px transparent; }
-  }
-
   .stats {
     display: grid;
     grid-template-columns: repeat(4, 1fr);
-    border-top: 1px solid var(--line);
-    border-bottom: 1px solid var(--line);
+    gap: 24px;
+    padding-top: 28px;
+    padding-bottom: 28px;
   }
   .stat {
-    padding: 28px 20px;
-    border-left: 1px solid var(--line);
+    display: flex;
+    align-items: baseline;
+    gap: 12px;
   }
-  .stat:first-child {
-    border-left: 0;
-    padding-left: 0;
-  }
-  .stat-n {
-    font-size: clamp(36px, 5vw, 56px);
+  .stat b {
+    font-size: 40px;
     font-weight: 600;
     letter-spacing: -0.04em;
-    line-height: 1;
-    font-variant-numeric: tabular-nums;
+    line-height: 1.1;
   }
-  .stat-l {
+  .stat span {
+    font-size: 15px;
     color: var(--muted);
-    font-size: 14px;
-    margin-top: 8px;
   }
-  @media (max-width: 720px) {
-    .stats { grid-template-columns: repeat(2, 1fr); }
-    .stat:nth-child(3) { border-left: 0; padding-left: 0; }
-    .stat:nth-child(n + 3) { border-top: 1px solid var(--line); }
+  @media (max-width: 860px) {
+    .stats { grid-template-columns: 1fr 1fr; gap: 20px 12px; }
+    .stat { flex-direction: column; gap: 2px; }
   }
 
   .intro {
@@ -425,9 +302,21 @@ const stats = [
     font-size: 14px;
     margin-bottom: 28px;
   }
+  /* The panel is black on the light page and white on the dark one, so its blues are the other way round */
+  .join .eyebrow {
+    color: #3b9bec;
+  }
+  :global([data-theme="dark"]) .join .eyebrow {
+    color: #0072ce;
+  }
+  @media (prefers-color-scheme: dark) {
+    :global(:root:not([data-theme="light"])) .join .eyebrow {
+      color: #0072ce;
+    }
+  }
   .join .btn {
-    background: var(--accent);
-    color: var(--accent-ink);
+    background: #0072ce;
+    color: #fff;
   }
   .join .btn:hover {
     background: var(--bg);
